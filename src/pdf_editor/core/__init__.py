@@ -1,0 +1,1 @@
+"""Backend-independent application model."""

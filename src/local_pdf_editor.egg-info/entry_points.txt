@@ -1,0 +1,2 @@
+[console_scripts]
+pdf-editor = pdf_editor.main:main
